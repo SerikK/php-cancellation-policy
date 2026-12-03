@@ -1,0 +1,27 @@
+{
+  "name": "serikk/cancellation-policy",
+  "description": "Cancellation and refund policy engine for bookings and tickets",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.4"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^11.5",
+    "phpstan/phpstan": "^2.1"
+  },
+  "autoload": {
+    "psr-4": {
+      "Booking\\Cancellation\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Booking\\Cancellation\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit",
+    "lint": "phpstan analyse --level=max src tests"
+  }
+}
